@@ -1,0 +1,6 @@
+review_id,app_version,stars,review_date,review_text,device
+T001,3.4.1,3,2026-11-12,"Love the app but it crashes every time I open settings.",Android
+T002,3.4.0,2,2026-11-14,"Would be nice if it didn't drain my battery.",iOS
+T003,3.4.1,2,2026-11-15,"Not sure if this is a bug or just me, the app won't sync.",Android
+T004,3.4.1,1,2026-11-18,"Great, another update that breaks login. Thanks a lot.",iOS
+T005,3.3.0,3,2026-11-20,"Is there any way to export my data?",Android
