@@ -1,0 +1,156 @@
+review_id,app_version,stars,review_date,review_text,device
+R001,3.4.0,4,2026-01-13,@sarah_m: Please add a home screen widget.,iOS
+R002,3.3.0,4,2026-04-05,Please add a dark mode.,Android
+R003,3.4.1,2,2026-09-04,Login fails with an error even with the right password.,Android
+R004,3.3.0,2,2026-11-23,Cannot log in since the last update.,Android
+R005,3.4.0,4,2026-11-14,Let me control which notifications I get.,iOS
+R006,3.4.1,2,2026-11-15,Okay app.,Android
+R007,3.3.0,4,2026-06-06,"Love this app, works great!",iOS
+R008,3.4.1,3,2026-04-28,Please support Face ID and fingerprint unlock.,Android
+R009,3.4.0,3,2026-06-09,Phone gets hot and battery dies fast.,Android
+R010,3.4.0,4,2026-07-22,"Need dark theme, the white screen hurts my eyes at night.",iOS
+R011,3.4.0,4,2026-03-01,Best app I have used this year.,iOS
+R012,3.3.0,3,2026-07-28,"Installed it yesterday, still exploring.",Android
+R013,3.4.1,4,2026-10-26,"Too many notifications, add notification settings.",Android
+R014,3.3.0,5,2026-04-10,"Love this app, works great!",iOS
+R015,3.2.0,1,2026-10-03,My changes never sync to the other phone.,Android
+R016,3.4.0,5,2026-09-15,Add a widget for quick access.,Android
+R017,3.4.1,3,2026-04-03,Add an offline mode so I can use it without internet.,iOS
+R018,3.4.1,3,2026-09-16,A widget would be so useful.,Android
+R019,3.2.0,3,2026-11-08,Add a widget for quick access.,Android
+R020,3.4.1,2,2026-10-13,Add a widget for quick access.,iOS
+R021,3.4.0,1,2026-03-12,It crashes when I open my profile.,Android
+R022,3.4.1,1,2026-08-10,"@ravi_t: Keeps crashing on startup, please fix.",iOS
+R023,3.4.1,3,2026-09-24,ऐप अच्छा है लेकिन ऑफलाइन मोड चाहिए।,Android
+R024,3.3.0,2,2026-04-03,Phone gets hot and battery dies fast.,iOS
+R025,3.4.0,3,2026-08-26,"So laggy, screens freeze for seconds.",iOS
+R026,3.4.0,3,2026-08-05,"So laggy, screens freeze for seconds.",Android
+R027,3.4.1,3,2026-08-18,"Love this app, works great!",Android
+R028,3.4.0,4,2026-08-16,"Love this app, works great!",iOS
+R029,3.4.0,3,2026-05-11,@john_doe: Would love offline access when I travel.,iOS
+R030,3.3.0,3,2026-01-18,@mike22: Is there a web version of this app?,iOS
+R031,3.3.0,4,2026-09-03,Would love offline access when I travel.,Android
+R032,3.4.0,4,2026-08-28,Please support Face ID and fingerprint unlock.,iOS
+R033,3.3.0,3,2026-10-02,Battery drain is terrible since the update.,Android
+R034,3.3.0,5,2026-05-01,"Fantastic, does everything I need.",Android
+R035,3.4.0,5,2026-05-02,"Fantastic, does everything I need.",Android
+R036,3.4.0,3,2026-03-12,Takes forever to open any screen.,Android
+R037,3.4.0,5,2026-03-16,"Super smooth and helpful, thank you!",iOS
+R038,3.3.0,3,2026-02-13,Need an option to turn off marketing notifications.,Android
+R039,3.3.0,4,2026-05-02,Please add a dark mode.,Android
+R040,3.3.0,2,2026-03-09,Login screen just keeps loading forever.,iOS
+R041,3.2.0,2,2026-06-20,@anna_b: App crashes every time I open it.,iOS
+R042,3.3.0,1,2026-03-26,App crashes every time I open it.,iOS
+R043,3.2.0,4,2026-06-21,"Need dark theme, the white screen hurts my eyes at night.",iOS
+R044,3.4.1,3,2026-07-09,A widget would be so useful.,iOS
+R045,3.4.1,4,2026-05-03,Best app I have used this year.,Android
+R046,3.2.0,3,2026-02-11,Okay app.,iOS
+R047,3.3.0,5,2026-11-03,Best app I have used this year.,Android
+R048,3.4.1,3,2026-08-12,Please add a home screen widget.,iOS
+R049,3.4.1,3,2026-09-05,Would love offline access when I travel.,iOS
+R050,3.4.0,4,2026-05-27,"Great app, highly recommend.",Android
+R051,3.2.0,5,2026-09-10,@anna_b: Please support Face ID and fingerprint unlock.,Android
+R052,3.4.1,2,2026-02-25,Add an offline mode so I can use it without internet.,iOS
+R053,3.3.0,3,2026-04-01,@ravi_t: It crashes when I open my profile.,Android
+R054,3.4.0,3,2026-08-19,"So laggy, screens freeze for seconds.",iOS
+R055,3.4.1,1,2026-01-06,This app eats my battery in an hour.,iOS
+R056,3.3.0,3,2026-02-23,Want biometric login instead of typing a password.,iOS
+R057,3.3.0,1,2026-10-23,This app eats my battery in an hour.,iOS
+R058,3.4.0,4,2026-08-16,Great app but I want dark mode and also offline access.,Android
+R059,3.4.0,4,2026-02-15,Please add a dark mode.,iOS
+R060,3.4.0,4,2026-10-09,Please support Face ID and fingerprint unlock.,iOS
+R061,3.4.1,3,2026-01-03,Want biometric login instead of typing a password.,iOS
+R062,3.4.1,3,2026-07-16,@ravi_t: Need an option to turn off marketing notifications.,iOS
+R063,3.4.1,2,2026-03-09,Login screen just keeps loading forever.,iOS
+R064,3.4.1,1,2026-07-09,"Sync is broken, my data does not update across devices.",iOS
+R065,3.4.0,3,2026-09-06,App crashes every time I open it.,Android
+R066,3.4.0,5,2026-07-24,"Fantastic, does everything I need.",iOS
+R067,3.4.0,5,2026-05-02,"Love this app, works great!",Android
+R068,3.4.0,4,2026-02-19,"@anna_b: Love this app, works great!",Android
+R069,3.4.0,3,2026-09-28,Let me control which notifications I get.,iOS
+R070,3.4.1,1,2026-09-09,"Sync is broken, my data does not update across devices.",iOS
+R071,3.4.1,2,2026-04-22,@sarah_m: Need a way to download my data as a PDF.,iOS
+R072,3.3.0,1,2026-03-15,Takes forever to open any screen.,Android
+R073,3.4.0,2,2026-11-15,@mike22: Login screen just keeps loading forever.,Android
+R074,3.4.0,5,2026-09-08,Add an offline mode so I can use it without internet.,Android
+R075,3.4.1,5,2026-10-20,"Love this app, works great!",Android
+R076,3.3.0,1,2026-01-26,Takes forever to open any screen.,iOS
+R077,3.3.0,5,2026-02-24,"Love this app, works great!",Android
+R078,3.3.0,2,2026-07-05,"So laggy, screens freeze for seconds.",iOS
+R079,3.3.0,3,2026-01-12,Please add a home screen widget.,Android
+R080,3.4.1,5,2026-10-19,@mike22: Best app I have used this year.,Android
+R081,3.4.1,4,2026-08-23,Let me control which notifications I get.,iOS
+R082,3.2.0,5,2026-05-19,I wish I could export my data to PDF.,iOS
+R083,3.4.0,2,2026-08-17,Payment keeps failing at checkout.,iOS
+R084,3.3.0,4,2026-09-23,Would love offline access when I travel.,iOS
+R085,3.4.1,5,2026-03-21,"Great app, highly recommend.",iOS
+R086,3.4.0,1,2026-01-18,App crashes every time I open it.,Android
+R087,3.4.0,5,2026-05-09,Clean design and very easy to use.,Android
+R088,3.4.1,4,2026-09-20,Please add a home screen widget.,iOS
+R089,3.4.0,3,2026-10-20,Add PDF export for reports please.,iOS
+R090,3.4.0,3,2026-06-19,Please add a dark mode.,Android
+R091,3.3.0,1,2026-01-28,"So laggy, screens freeze for seconds.",iOS
+R092,3.4.0,1,2026-06-14,Login fails with an error even with the right password.,iOS
+R093,3.2.0,4,2026-09-02,I wish I could export my data to PDF.,iOS
+R094,3.4.0,5,2026-06-11,"Love this app, works great!",Android
+R095,3.4.1,1,2026-07-22,Login screen just keeps loading forever.,iOS
+R096,3.4.1,3,2026-07-21,Clean design and very easy to use.,iOS
+R097,3.4.1,4,2026-08-05,Need an option to turn off marketing notifications.,Android
+R098,3.4.1,3,2026-05-28,Clean design and very easy to use.,iOS
+R099,3.4.0,3,2026-04-05,Add an offline mode so I can use it without internet.,iOS
+R100,3.4.1,4,2026-04-25,Add an offline mode so I can use it without internet.,iOS
+R101,3.4.1,2,2026-03-17,"So laggy, screens freeze for seconds.",Android
+R102,3.4.1,3,2026-11-02,Please let me use the app offline.,Android
+R103,3.3.0,5,2026-08-03,Clean design and very easy to use.,Android
+R104,3.4.0,5,2026-08-10,"Great app, highly recommend.",iOS
+R105,3.4.0,2,2026-02-02,"So laggy, screens freeze for seconds.",Android
+R106,3.3.0,3,2026-06-26,Would love offline access when I travel.,iOS
+R107,3.4.1,3,2026-05-24,@priya_k: Best app I have used this year.,iOS
+R108,3.4.1,2,2026-02-08,@sarah_m: Phone gets hot and battery dies fast.,Android
+R109,3.3.0,4,2026-09-21,Let me control which notifications I get.,iOS
+R110,3.4.0,1,2026-03-18,"So laggy, screens freeze for seconds.",Android
+R111,3.3.0,3,2026-11-20,What is the difference between free and premium?,Android
+R112,3.4.0,4,2026-04-14,Add a widget for quick access.,iOS
+R113,3.3.0,3,2026-02-15,How do I change my email address?,Android
+R114,3.3.0,4,2026-05-20,"Love this app, works great!",iOS
+R115,3.2.0,3,2026-07-11,Would love offline access when I travel.,Android
+R116,3.3.0,1,2026-08-07,@anna_b: It crashes when I open my profile.,Android
+R117,3.3.0,2,2026-03-17,@anna_b: I was charged but the payment shows failed.,iOS
+R118,3.4.0,3,2026-07-11,Add an offline mode so I can use it without internet.,iOS
+R119,3.2.0,3,2026-07-02,App is very slow to load.,Android
+R120,3.2.0,1,2026-10-19,This app eats my battery in an hour.,Android
+R121,3.3.0,4,2026-04-27,"Too many notifications, add notification settings.",iOS
+R122,3.3.0,3,2026-03-10,Is there a web version of this app?,iOS
+R123,3.4.0,4,2026-03-13,"Me encanta la app, pero necesito el modo oscuro.",Android
+R124,3.4.0,5,2026-02-25,I wish I could export my data to PDF.,Android
+R125,3.4.0,5,2026-01-07,A widget would be so useful.,iOS
+R126,3.4.0,1,2026-04-22,Takes forever to open any screen.,iOS
+R127,3.4.0,3,2026-01-07,@john_doe: Okay app.,iOS
+R128,3.4.0,2,2026-03-07,App crashes every time I open it.,iOS
+R129,3.4.1,1,2026-04-06,"So laggy, screens freeze for seconds.",iOS
+R130,3.4.0,5,2026-04-14,Clean design and very easy to use.,Android
+R131,3.4.1,1,2026-11-04,Phone gets hot and battery dies fast.,Android
+R132,3.4.0,5,2026-08-15,"Super smooth and helpful, thank you!",Android
+R133,3.4.0,4,2026-07-18,@sarah_m: Please let me use the app offline.,Android
+R134,3.4.1,3,2026-06-20,Add PDF export for reports please.,iOS
+R135,3.2.0,1,2026-02-22,Payment keeps failing at checkout.,Android
+R136,3.4.1,1,2026-09-25,@mike22: Payment keeps failing at checkout.,iOS
+R137,3.4.0,2,2026-07-03,It crashes when I open my profile.,iOS
+R138,3.4.0,3,2026-03-21,I wish I could export my data to PDF.,iOS
+R139,3.4.0,4,2026-11-20,@anna_b: Let me control which notifications I get.,iOS
+R140,3.4.1,1,2026-04-08,App is very slow to load.,Android
+R141,3.4.0,4,2026-05-23,"Fantastic, does everything I need.",iOS
+R142,3.4.0,5,2026-10-24,Clean design and very easy to use.,Android
+R143,3.3.0,3,2026-07-01,Add a widget for quick access.,Android
+R144,3.4.0,5,2026-08-03,Clean design and very easy to use.,Android
+R145,3.4.0,1,2026-09-02,"Sync is broken, my data does not update across devices.",iOS
+R146,3.4.1,5,2026-09-01,"Great app, highly recommend.",Android
+R147,3.4.1,3,2026-07-18,"@mike22: Need dark theme, the white screen hurts my eyes at night.",Android
+R148,3.4.0,3,2026-05-13,Need an option to turn off marketing notifications.,Android
+R149,3.4.0,1,2026-08-01,"Cannot complete payment, error every time.",Android
+R150,3.3.0,3,2026-08-10,@anna_b: Is there a web version of this app?,iOS
+R151,3.4.0,5,2026-02-21,@john_doe: Add a widget for quick access.,iOS
+R152,3.4.0,4,2026-02-17,Need a way to download my data as a PDF.,iOS
+R153,3.4.0,3,2026-05-17,Is there a web version of this app?,iOS
+R154,3.4.1,4,2026-06-14,Want biometric login instead of typing a password.,Android
+R155,3.4.1,1,2026-09-25,Takes forever to open any screen.,Android
