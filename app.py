@@ -108,7 +108,7 @@ def classify_batch(client, batch):
             return labels
         except Exception as e:
             last_error = e
-            time.sleep(10)
+            time.sleep(20)
     raise RuntimeError(f"The AI request failed after 2 tries: {last_error}")
 
 
@@ -167,6 +167,8 @@ def cluster_reviews(client, subset, kind):
             response = client.chat.completions.create(
                 model=MODEL,
                 temperature=0,
+                reasoning_effort="low",
+                max_completion_tokens=4000,
                 response_format={"type": "json_object"},
                 messages=[
                     {"role": "system", "content": prompt},
@@ -183,7 +185,7 @@ def cluster_reviews(client, subset, kind):
             return assigned
         except Exception as e:
             last_error = e
-            time.sleep(10)
+            time.sleep(20)
     raise RuntimeError(f"The AI clustering request failed after 2 tries: {last_error}")
 
 
@@ -289,7 +291,7 @@ def write_story(client, title, kind, sample_texts):
             return story, criteria
         except Exception as e:
             last_error = e
-            time.sleep(10)
+            time.sleep(20)
     raise RuntimeError(f"Could not write a valid user story for '{title}': {last_error}")
 
 
